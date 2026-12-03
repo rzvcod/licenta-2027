@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://s-ald.eam.ase.ro/student -->
+<html lang="ro"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#045c8c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Platforma S-ALD | EAM">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="https://s-ald.eam.ase.ro/manifest.php">
+<link rel="icon" href="https://s-ald.eam.ase.ro/assets/pwa/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./Licenta - S-ALD_files/cropped-logo-blue.jpg">
+<script>
+(function(){
+  if (!('serviceWorker' in navigator)) return;
+  var ua = navigator.userAgent || '';
+  var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (iOS) {
+    navigator.serviceWorker.getRegistrations().then(function (rs) {
+      rs.forEach(function (r) { r.unregister(); });
+    });
+    return;
+  }
+  var u = "\/sw.js";
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register(u).catch(function () {});
+  });
+})();
+</script>
+    <title>Tema licenta - S-ALD (DRRSI | Zapp Telecom)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Licenta - S-ALD_files/css2" rel="stylesheet">
+    <link href="./Licenta - S-ALD_files/bootstrap.min.css" rel="stylesheet">
+    <link href="./Licenta - S-ALD_files/app.css" rel="stylesheet">
+    <script src="./Licenta - S-ALD_files/app.js" defer=""></script>
+    <script src="./Licenta - S-ALD_files/ux-help.js" defer=""></script>
+    <script src="./Licenta - S-ALD_files/student-wizard-draft.js" defer=""></script>
+    <script src="./Licenta - S-ALD_files/cnp-utils.js" defer=""></script>
+</head>
+<body data-role="student" data-page="student-wizard" data-user-id="306" data-wizard-flow="normal" data-wizard-step="1" class="eam-app-shell">
+<header class="eam-topbar app-header">
+    <div class="eam-topbar__inner">
+        <a class="eam-topbar__brand brand" href="https://s-ald.eam.ase.ro/login">
+            Platforma S-ALD | EAM        </a>
+
+        <nav class="eam-topnav" aria-label="Navigare principala">
+                            <a href="https://s-ald.eam.ase.ro/student" class="eam-topnav__link is-active">
+                    <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>                    <span>Tema licenta</span>
+                                    </a>
+                            <a href="https://s-ald.eam.ase.ro/drssi-survey" class="eam-topnav__link">
+                    <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>                    <span>Chestionar DRSSI</span>
+                                    </a>
+                            <a href="https://s-ald.eam.ase.ro/contact" class="eam-topnav__link">
+                    <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>                    <span>Asistență</span>
+                                    </a>
+                            <a href="https://s-ald.eam.ase.ro/profil" class="eam-topnav__link">
+                    <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>                    <span>Setări</span>
+                                    </a>
+                    </nav>
+
+        <div class="eam-topbar__actions">
+            <div class="notif-wrap eam-notif-wrap">
+                <button type="button" class="eam-topbar__icon-btn notif-trigger" data-notif-toggle="" aria-expanded="false" aria-label="Notificari">
+                    <svg class="eam-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>                                            <span class="eam-topbar__badge">5</span>
+                                    </button>
+                <div class="notif-menu" data-notif-menu="">
+                    <div class="notif-head">Notificari recente</div>
+                                                                        <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari?mark=2863">
+                                Cererea ta a avansat în flux                                <small>2026-07-01 09:25:23</small>
+                            </a>
+                                                    <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari?mark=2861">
+                                Cererea ta a fost trimisă                                <small>2026-07-01 09:21:14</small>
+                            </a>
+                                                    <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari?mark=2856">
+                                Cererea ta este indisponibilă                                <small>2026-07-01 09:08:36</small>
+                            </a>
+                                                    <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari?mark=2842">
+                                Cererea ta a fost trimisă                                <small>2026-06-30 22:16:32</small>
+                            </a>
+                                                    <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari?mark=2433">
+                                Cererea ta a fost trimisă                                <small>2026-06-24 10:06:21</small>
+                            </a>
+                                                                <a class="notif-item" href="https://s-ald.eam.ase.ro/notificari"><small>Vezi toate notificarile</small></a>
+                </div>
+            </div>
+
+            <button type="button" class="eam-topbar__icon-btn eam-topbar__help-btn" data-start-tour="" aria-label="Ajutor">
+                <svg class="eam-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 1 1 5.82 1c0 2-3 2-3 4"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>            </button>
+
+            <a class="eam-id-chip eam-id-chip--profile" href="https://s-ald.eam.ase.ro/profil" title="Florea Razvan Stefan — Student">
+                <span class="eam-id-chip__brand">
+                                            <img src="./Licenta - S-ALD_files/unnamed.jpg" alt="" class="eam-id-chip__photo">
+                                    </span>
+                <span class="eam-id-chip__meta">
+                    <span class="eam-id-chip__name">Florea Razvan Stefan</span>
+                    <span class="eam-id-chip__role">Student</span>
+                </span>
+            </a>
+
+                            <a class="eam-topbar__icon-btn" href="https://s-ald.eam.ase.ro/logout" title="Deconectare" aria-label="Deconectare">
+                    <svg class="eam-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>                </a>
+                    </div>
+    </div>
+    </header>
+<script>document.body.classList.add('eam-app-shell');</script>
+
+<nav class="eam-bottomnav" aria-label="Navigare mobilă">
+    <a href="https://s-ald.eam.ase.ro/student" class="eam-bottomnav__link">
+        <svg class="eam-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path></svg>        <span>Acasă</span>
+    </a>
+        <a href="https://s-ald.eam.ase.ro/student" class="eam-bottomnav__link is-active">
+        <svg class="eam-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>        <span>Tema</span>
+    </a>
+        <a href="https://s-ald.eam.ase.ro/contact" class="eam-bottomnav__link">
+        <svg class="eam-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>        <span>Asistență</span>
+            </a>
+    <a href="https://s-ald.eam.ase.ro/notificari" class="eam-bottomnav__link">
+        <svg class="eam-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>        <span>Notificări</span>
+                    <span class="eam-bottomnav__badge">5</span>
+            </a>
+    <button type="button" class="eam-bottomnav__link eam-bottomnav__menu" id="eam-mobile-menu-open" aria-expanded="false" aria-controls="eam-mobile-menu">
+        <svg class="eam-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>        <span>Meniu</span>
+    </button>
+</nav>
+
+<div class="eam-mobile-menu" id="eam-mobile-menu" hidden="">
+    <button type="button" class="eam-mobile-menu__backdrop" id="eam-mobile-menu-backdrop" aria-label="Închide meniul"></button>
+    <div class="eam-mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Meniu cont">
+        <div class="eam-mobile-menu__head">
+            <strong>Florea Razvan Stefan</strong>
+            <span>Student</span>
+        </div>
+        <a href="https://s-ald.eam.ase.ro/profil" class="eam-mobile-menu__link">
+            <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 6-6 8-6s6.5 2 8 6"></path></svg>            <span>Profil și setări</span>
+        </a>
+                <a href="https://s-ald.eam.ase.ro/drssi-survey" class="eam-mobile-menu__link">
+            <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>            <span>Chestionar DRSSI</span>
+        </a>
+                <button type="button" class="eam-mobile-menu__link" data-start-tour="">
+            <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 1 1 5.82 1c0 2-3 2-3 4"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>            <span>Ghid platformă</span>
+        </button>
+                <a href="https://s-ald.eam.ase.ro/logout" class="eam-mobile-menu__link eam-mobile-menu__link--danger">
+            <svg class="eam-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>            <span>Deconectare</span>
+        </a>
+            </div>
+</div>
+<script>
+(function() {
+    var openBtn = document.getElementById('eam-mobile-menu-open');
+    var menu = document.getElementById('eam-mobile-menu');
+    var backdrop = document.getElementById('eam-mobile-menu-backdrop');
+    if (!openBtn || !menu || !backdrop) return;
+    function setOpen(open) {
+        menu.hidden = !open;
+        openBtn.classList.toggle('is-open', open);
+        openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.body.classList.toggle('eam-mobile-menu-open', open);
+    }
+    openBtn.addEventListener('click', function() { setOpen(menu.hidden); });
+    backdrop.addEventListener('click', function() { setOpen(false); });
+    menu.querySelectorAll('a, button[type="submit"]').forEach(function(el) {
+        el.addEventListener('click', function() { setOpen(false); });
+    });
+})();
+</script>
+<div class="container app-page eam-workflow-page eam-wizard-page">
+    <header class="eam-page-head">
+        <div class="eam-page-head__main">
+            <h1 class="eam-page-head__title" data-tour-step="1" data-tour-title="Wizard student" data-tour-desc="Urmează pașii în ordine: profesor, temă, încărcare PDF și trimitere.">Selectare temă de licenta</h1>
+            <p class="eam-page-head__desc">Sistemul te ghidează pas cu pas până la trimiterea cererii către profesor.</p>
+                    </div>
+    </header>
+
+    <div class="platform-info-banner mb-4" role="status" aria-live="polite">
+    <div class="platform-info-banner-inner">
+        <span class="platform-info-banner-label">Anunț platformă</span>
+        <div class="platform-info-banner-text">UPDATE: Operatiunea a inceput<br>
+<br>
+Mentenanță programată pentru serverweb.zappnet.ro<br>
+<br>
+Vă informăm că, în vederea optimizării răcirii și a stării generale a echipamentelor hardware, vom efectua o sesiune de mentenanță fizică asupra serverului serverweb.zappnet.ro.<br>
+<br>
+Detaliile intervenției:<br>
+<br>
+Data începerii: 3 iulie 2026, ora 23:55<br>
+<br>
+Data finalizării: 4 iulie 2026, ora 01:55<br>
+<br>
+Impact:<br>
+Pe parcursul acestui interval (durata totală de 2 ore), vor exista perioade de downtime intermitent. Serviciile găzduite pe server pot deveni indisponibile temporar pe măsură ce echipa tehnică efectuează curățarea ventilatoarelor și înlocuirea pastei termoconductoare.<br>
+<br>
+Vă mulțumim pentru înțelegere.</div>
+    </div>
+</div>
+
+        
+                
+            <div class="app-card eam-panel mb-4">
+            <div class="card-header">Nu poți trimite o nouă cerere</div>
+            <div class="card-body">
+                <p class="mb-2">
+                    Ai deja o cerere  <strong>în așteptare</strong> pentru:
+                </p>
+                <p class="mb-1"><strong>Cercetare de marketing privind impactul social media asupra comportamentului de cumpărare a alimentelor</strong></p>
+                <p class="mb-0">Prof. ION RALUCA ANDREEA · Etapă flux: La Director · 2026-07-01 09:21:10</p>
+                                                    <p class="small text-muted mt-3 mb-1">
+                        Locuri profesor (licență):
+                        <strong>8/10</strong>
+                        (7 acceptați, 1 în flux)
+                    </p>
+                                                    <details class="prof-topics-free-toggle small mt-2">
+                        <summary>Teme ocupate la profesor (3)</summary>
+                        <div class="prof-topics-scroll mt-1">
+                            <ul class="list-unstyled small text-muted mb-0">
+                                                                    <li class="topic-title-cell" title="Implicațiile nutriționale ale consumului de alimente procesate și ultraprocesate">
+                                        Implicațiile nutriționale ale consumului de alimente procesate și ultraprocesate                                        — 1/1                                    </li>
+                                                                    <li class="topic-title-cell" title="Perfecționarea mixului de marketing la o organizație agroalimentară">
+                                        Perfecționarea mixului de marketing la o organizație agroalimentară                                        — 1/1                                    </li>
+                                                                    <li class="topic-title-cell" title="Perfecționarea politicii de produs pentru organizațiile agroalimentare">
+                                        Perfecționarea politicii de produs pentru organizațiile agroalimentare                                        — 1/1                                    </li>
+                                                            </ul>
+                        </div>
+                    </details>
+                                            </div>
+        </div>
+    
+    <div class="eam-section-head">
+        <h2 class="eam-section-head__title">Cererile mele</h2>
+    </div>
+            <h3 class="h6 fw-bold mb-2">Acceptate</h3>
+                    <div class="app-card eam-panel mb-3">
+                <div class="empty-state">Nu există încă cereri acceptate.</div>
+            </div>
+        
+        <h3 class="h6 fw-bold mt-4 mb-2">În așteptare</h3>
+                                                    <div class="request-card">
+                    <div class="request-title">Cercetare de marketing privind impactul social media asupra comportamentului de cumpărare a alimentelor</div>
+                    <div class="request-meta">Prof. ION RALUCA ANDREEA · Etapă flux: La Director · 2026-07-01 09:21:10</div>
+                    <div class="request-footer">
+                        <span class="status-badge status-pending">În așteptare</span>
+                                            </div>
+                </div>
+                    
+        <h3 class="h6 fw-bold mt-4 mb-2">Indisponibile / Anulate</h3>
+                                                    <div class="request-card">
+                    <div class="request-title">..</div>
+                    <div class="request-meta">Prof. Profesor coordonator · Etapă flux: Anulată de tine · 2026-07-01 09:21:11</div>
+                                        <div class="request-footer">
+                        <span class="status-badge status-rejected">Anulată de tine</span>
+                                            </div>
+                </div>
+                                            <div class="request-card">
+                    <div class="request-title">.</div>
+                    <div class="request-meta">Prof. Profesor coordonator · Etapă flux: Anulată de tine · 2026-06-30 22:16:31</div>
+                                        <div class="request-footer">
+                        <span class="status-badge status-rejected">Anulată de tine</span>
+                                            </div>
+                </div>
+                                            <div class="request-card">
+                    <div class="request-title">Influența factorilor psihologici asupra deciziei de cumpărare a alimentelor</div>
+                    <div class="request-meta">Prof. ION RALUCA ANDREEA · Etapă flux: Închisă · 2026-06-30 22:16:29</div>
+                                            <div class="request-meta mt-1"><strong>Motiv indisponibil:</strong> Propun modificarea titlului</div>
+                                        <div class="request-footer">
+                        <span class="status-badge status-rejected">Indisponibil</span>
+                                                    <div class="mt-2">
+                                <a href="https://s-ald.eam.ase.ro/student_wizard.php?flow=retry&amp;retry_request_id=427" class="btn btn-app btn-app-outline-primary btn-sm">
+                                    Intră în fluxul de realegere (Tema 1 / Tema 2)
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+                                            <div class="request-card">
+                    <div class="request-title">Neuromarketingul și Economia Atenției in social media: Impactul Algoritmilor de tip Short-Form Video asupra Comportamentului Alimentar Impulsiv al Generației Z</div>
+                    <div class="request-meta">Prof. LADARU GEORGIANA RALUCA · Etapă flux: Închisă · 2026-06-24 10:06:21</div>
+                                            <div class="request-meta mt-1"><strong>Motiv indisponibil:</strong> Am atins numarul maxim de studenti la indrumare.</div>
+                                        <div class="request-footer">
+                        <span class="status-badge status-rejected">Indisponibil</span>
+                                                    <div class="mt-2">
+                                <a href="https://s-ald.eam.ase.ro/student_wizard.php?flow=retry&amp;retry_request_id=386" class="btn btn-app btn-app-outline-primary btn-sm">
+                                    Intră în fluxul de realegere (Tema 1 / Tema 2)
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+                        
+    <div class="app-card eam-panel staff-card-elevated mt-4 mb-4">
+        <div class="card-header">Înscriere examen de licență</div>
+        <div class="card-body">
+            <p class="small text-muted mb-3">
+                Completează datele mai jos. Platforma generează automat formularul PDF (cerere + declarații) cu informațiile tale.
+                Datele sunt stocate criptat; PDF-ul generat este transmis către secretariat.
+            </p>
+                            <div class="alert alert-app alert-warning mb-3" role="status">
+                    <p class="mb-2">Perioada de înscriere la examenul de licență începe la 25.06.2027.</p>
+                                            <p class="small mb-0 text-muted">Perioadă programată: 25.06.2027 – 26.06.2026</p>
+                                    </div>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                <a href="https://s-ald.eam.ase.ro/download_inscriere_examen_form.php?mode=inline" target="_blank" rel="noopener" class="btn btn-app btn-app-outline-primary btn-sm">Previzualizează șablon gol</a>
+            </div>
+            
+                    </div>
+    </div>
+
+    </div>
+<script>
+(function() {
+    var cnpInput = document.getElementById('exam-field-cnp');
+    var cnpError = document.getElementById('exam-cnp-error');
+    var genderHidden = document.getElementById('exam-field-gender');
+    var genderDisplay = document.getElementById('exam-field-gender_display');
+    var dataNastere = document.getElementById('exam-field-data_nastere');
+    var localitate = document.getElementById('exam-field-localitate_nastere');
+    var judet = document.getElementById('exam-field-judet_sector');
+
+    function applyCnpDerivation(forceDerived) {
+        if (!cnpInput || !window.EamCnp) return;
+        var parsed = window.EamCnp.parse(cnpInput.value);
+        if (!parsed.valid) {
+            if (cnpError) {
+                if (cnpInput.value.replace(/\s+/g, '').length >= 13) {
+                    cnpError.textContent = parsed.error || 'CNP invalid.';
+                    cnpError.classList.remove('d-none');
+                } else {
+                    cnpError.textContent = '';
+                    cnpError.classList.add('d-none');
+                }
+            }
+            return;
+        }
+        if (cnpError) {
+            cnpError.textContent = '';
+            cnpError.classList.add('d-none');
+        }
+        if (genderHidden) genderHidden.value = parsed.gender;
+        if (genderDisplay) genderDisplay.value = parsed.student_label + ' — ' + parsed.subsemnat;
+        if (dataNastere && (forceDerived || !dataNastere.dataset.userEdited)) {
+            dataNastere.value = parsed.data_nastere;
+        }
+        if (judet && (forceDerived || !judet.dataset.userEdited)) {
+            judet.value = parsed.judet_sector;
+        }
+        if (localitate && parsed.localitate_nastere && (forceDerived || !localitate.dataset.userEdited)) {
+            localitate.value = parsed.localitate_nastere;
+        }
+    }
+
+    [dataNastere, localitate, judet].forEach(function(el) {
+        if (!el) return;
+        el.addEventListener('input', function() {
+            el.dataset.userEdited = '1';
+        });
+    });
+
+    if (cnpInput) {
+        cnpInput.addEventListener('input', function() {
+            cnpInput.value = cnpInput.value.replace(/\D+/g, '').slice(0, 13);
+            if (cnpInput.value.length === 13) {
+                applyCnpDerivation(true);
+            }
+        });
+        cnpInput.addEventListener('blur', function() {
+            applyCnpDerivation(true);
+        });
+        if (cnpInput.value.replace(/\s+/g, '').length === 13) {
+            applyCnpDerivation(false);
+        }
+    }
+})();
+</script>
+<script src="./Licenta - S-ALD_files/bootstrap.bundle.min.js"></script>
+<script>
+(function() {
+    var schema = [{"title":"Date personale","fields":[{"key":"full_name","label":"Nume și prenume","type":"text","options":[]},{"key":"cnp","label":"CNP","type":"text","options":[]},{"key":"gender_display","label":"Formulare oficiale (din CNP)","type":"readonly","options":[]},{"key":"domiciliu","label":"Domiciliu (localitate, stradă, nr.)","type":"text","options":[]},{"key":"telefon","label":"Telefon","type":"tel","options":[]},{"key":"email","label":"Adresă e-mail","type":"email","options":[]}]},{"title":"Act de identitate","fields":[{"key":"data_nastere","label":"Data nașterii","type":"text","options":[]},{"key":"localitate_nastere","label":"Localitatea nașterii","type":"text","options":[]},{"key":"judet_sector","label":"Județ \/ sector naștere","type":"text","options":[]},{"key":"ci_seria","label":"Seria CI","type":"text","options":[]},{"key":"ci_numar","label":"Număr CI","type":"text","options":[]},{"key":"ci_eliberat_de","label":"CI eliberat de","type":"text","options":[]},{"key":"ci_eliberat_la","label":"CI eliberat la data","type":"text","options":[]}]},{"title":"Studii","fields":[{"key":"promotie","label":"Promoția","type":"text","options":[]},{"key":"an_univ_start","label":"Anul universitar început studii","type":"text","options":[]},{"key":"perioada_de","label":"Student în perioada — de la","type":"text","options":[]},{"key":"perioada_pana","label":"Student în perioada — până la","type":"text","options":[]}]},{"title":"Lucrare de licență","fields":[{"key":"titlu_lucrare","label":"Titlul lucrării de licență","type":"textarea","options":[]},{"key":"coordonator","label":"Coordonator științific","type":"text","options":[]},{"key":"data_cerere","label":"Data cererii","type":"text","options":[]}]},{"title":"Declarații (Anexa 1)","fields":[{"key":"absolvit_alta_universitate","label":"Ai absolvit o altă facultate \/ masterat la altă universitate?","type":"select","options":{"nu":"Nu","da":"Da"}},{"key":"facultate_anterioara","label":"Dacă da: program, an absolvire, universitate","type":"textarea","options":[]},{"key":"data_declaratie","label":"Data declarațiilor","type":"text","options":[]}]},{"title":"Declarație IAG (Anexa 3A)","fields":[{"key":"iag_utilizat","label":"Ai utilizat instrumente IAG (inteligență artificială generativă)?","type":"select","options":{"nu":"Nu","da":"Da"}},{"key":"iag_instrument","label":"Instrument(e) IAG utilizat(e)","type":"text","options":[]},{"key":"iag_scop","label":"Scopul utilizării IAG (traducere, revizuire etc.)","type":"textarea","options":[]},{"key":"iag_data_interactiune","label":"Data interacțiunii cu IAG","type":"text","options":[]}]}];
+    var mainForm = document.getElementById('exam-enrollment-form');
+    var previewBtn = document.getElementById('exam-enrollment-preview-btn');
+    var previewModalEl = document.getElementById('exam-enrollment-preview-modal');
+    var previewContent = document.getElementById('exam-enrollment-preview-content');
+    var previewErrors = document.getElementById('exam-enrollment-preview-errors');
+    var previewPdfBtn = document.getElementById('exam-enrollment-preview-pdf-btn');
+    var previewSubmitBtn = document.getElementById('exam-enrollment-preview-submit-btn');
+    var previewPdfForm = document.getElementById('exam-enrollment-preview-pdf-form');
+    var previewModal = previewModalEl && window.bootstrap ? new window.bootstrap.Modal(previewModalEl) : null;
+
+    function fieldValue(key) {
+        var el = document.getElementById('exam-field-' + key);
+        if (!el) return '';
+        if (el.tagName === 'SELECT') return el.value;
+        return (el.value || '').trim();
+    }
+
+    function displayValue(field) {
+        var val = fieldValue(field.key);
+        if (field.type === 'select' && field.options && field.options[val]) {
+            return field.options[val];
+        }
+        if (field.type === 'readonly') {
+            var ro = document.getElementById('exam-field-' + field.key);
+            return ro ? ro.value.trim() : val;
+        }
+        return val;
+    }
+
+    function collectClientIssues() {
+        var issues = [];
+        if (!mainForm) return issues;
+        if (!mainForm.checkValidity()) {
+            issues.push('Completează toate câmpurile obligatorii marcate cu *.');
+        }
+        var cnp = fieldValue('cnp');
+        if (cnp && window.EamCnp) {
+            var parsed = window.EamCnp.parse(cnp);
+            if (!parsed.valid) {
+                issues.push(parsed.error || 'CNP invalid.');
+            }
+        }
+        var sigExisting = document.getElementById('exam-enrollment-signature-existing');
+        var sigData = document.getElementById('exam-enrollment-signature-data');
+        var hasSig = (sigData && sigData.value) || (sigExisting && sigExisting.value === '1');
+        if (window.examEnrollmentHasSignatureStroke) {
+            hasSig = true;
+        }
+        if (!hasSig) {
+            issues.push('Semnează în chenar înainte de previzualizare sau trimitere.');
+        }
+        return issues;
+    }
+
+    function escapeHtml(text) {
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    function renderPreview() {
+        if (!previewContent) return;
+        var html = '';
+        schema.forEach(function(section) {
+            html += '<div class="mb-3"><h3 class="h6 mb-2">' + escapeHtml(section.title) + '</h3><dl class="row mb-0 small">';
+            section.fields.forEach(function(field) {
+                var val = displayValue(field);
+                if (val === '' && ['facultate_anterioara', 'iag_instrument', 'iag_scop', 'iag_data_interactiune'].indexOf(field.key) !== -1) {
+                    return;
+                }
+                html += '<dt class="col-sm-5 text-muted">' + escapeHtml(field.label) + '</dt>';
+                html += '<dd class="col-sm-7">' + (val === '' ? '<span class="text-danger">— necompletat</span>' : escapeHtml(val).replace(/\n/g, '<br>')) + '</dd>';
+            });
+            html += '</dl></div>';
+        });
+        var sigOk = (document.getElementById('exam-enrollment-signature-data') || {}).value
+            || (document.getElementById('exam-enrollment-signature-existing') || {}).value === '1'
+            || window.examEnrollmentHasSignatureStroke;
+        html += '<div class="mb-0"><h3 class="h6 mb-2">Semnătură</h3><p class="small mb-0">' +
+            (sigOk ? '<span class="text-success">Semnătură desenată / salvată</span>' : '<span class="text-danger">Lipsește semnătura în chenar</span>') +
+            '</p></div>';
+        previewContent.innerHTML = html;
+    }
+
+    function showPreview() {
+        var issues = collectClientIssues();
+        if (previewErrors) {
+            if (issues.length) {
+                previewErrors.textContent = issues.join(' ');
+                previewErrors.classList.remove('d-none');
+            } else {
+                previewErrors.textContent = '';
+                previewErrors.classList.add('d-none');
+            }
+        }
+        renderPreview();
+        if (previewModal) previewModal.show();
+    }
+
+    function copyFieldsToPreviewPdfForm() {
+        if (!previewPdfForm || !mainForm) return false;
+        if (typeof window.examEnrollmentSyncSignature === 'function') {
+            window.examEnrollmentSyncSignature();
+        }
+        previewPdfForm.querySelectorAll('input[data-preview-copy]').forEach(function(node) {
+            node.remove();
+        });
+        mainForm.querySelectorAll('input, textarea, select').forEach(function(el) {
+            if (!el.name || el.type === 'file') return;
+            if (el.name === 'action' || el.name === 'csrf_token') return;
+            var hidden = document.createElement('input');
+            hidden.type = 'hidden';
+            hidden.name = el.name;
+            hidden.value = el.value;
+            hidden.setAttribute('data-preview-copy', '1');
+            previewPdfForm.appendChild(hidden);
+        });
+        return true;
+    }
+
+    if (previewBtn) previewBtn.addEventListener('click', showPreview);
+    if (previewPdfBtn) {
+        previewPdfBtn.addEventListener('click', function() {
+            if (!copyFieldsToPreviewPdfForm()) return;
+            var baseAction = previewPdfForm.getAttribute('action').split('?')[0];
+            previewPdfForm.setAttribute('action', baseAction + '?t=' + Date.now());
+            previewPdfForm.submit();
+        });
+    }
+    if (previewSubmitBtn && mainForm) {
+        previewSubmitBtn.addEventListener('click', function() {
+            if (typeof window.examEnrollmentSyncSignature === 'function') {
+                window.examEnrollmentSyncSignature();
+            }
+            if (previewModal) previewModal.hide();
+            if (typeof mainForm.requestSubmit === 'function') {
+                mainForm.requestSubmit();
+            } else {
+                mainForm.submit();
+            }
+        });
+    }
+})();
+</script>
+<script>
+(function() {
+    var canvas = document.getElementById('exam-enrollment-signature-pad');
+    var clearBtn = document.getElementById('exam-enrollment-signature-clear');
+    var hiddenInput = document.getElementById('exam-enrollment-signature-data');
+    var existingInput = document.getElementById('exam-enrollment-signature-existing');
+    var mainForm = document.getElementById('exam-enrollment-form');
+    if (!canvas || !hiddenInput) return;
+
+    var ctx = canvas.getContext('2d');
+    var drawing = false;
+    var hasStroke = false;
+    window.examEnrollmentHasSignatureStroke = false;
+
+    function pointFromEvent(e) {
+        var rect = canvas.getBoundingClientRect();
+        var scaleX = canvas.width / rect.width;
+        var scaleY = canvas.height / rect.height;
+        var touch = (e.touches && e.touches[0]) || (e.changedTouches && e.changedTouches[0]) || null;
+        var clientX = touch ? touch.clientX : e.clientX;
+        var clientY = touch ? touch.clientY : e.clientY;
+        return {
+            x: (clientX - rect.left) * scaleX,
+            y: (clientY - rect.top) * scaleY
+        };
+    }
+    function startDraw(e) {
+        drawing = true;
+        var p = pointFromEvent(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        e.preventDefault();
+    }
+    function moveDraw(e) {
+        if (!drawing) return;
+        var p = pointFromEvent(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.strokeStyle = '#102a43';
+        ctx.lineWidth = 2.2;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.stroke();
+        hasStroke = true;
+        window.examEnrollmentHasSignatureStroke = true;
+        e.preventDefault();
+    }
+    function endDraw(e) {
+        if (!drawing) return;
+        drawing = false;
+        e.preventDefault();
+    }
+    function clearCanvas() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasStroke = false;
+        window.examEnrollmentHasSignatureStroke = false;
+        hiddenInput.value = '';
+    }
+    window.examEnrollmentSyncSignature = function() {
+        if (hasStroke) {
+            hiddenInput.value = canvas.toDataURL('image/png');
+            if (existingInput) existingInput.value = '0';
+        }
+    };
+
+    canvas.addEventListener('mousedown', startDraw);
+    canvas.addEventListener('mousemove', moveDraw);
+    window.addEventListener('mouseup', endDraw);
+    canvas.addEventListener('touchstart', startDraw, { passive: false });
+    canvas.addEventListener('touchmove', moveDraw, { passive: false });
+    canvas.addEventListener('touchend', endDraw, { passive: false });
+    if (clearBtn) clearBtn.addEventListener('click', clearCanvas);
+
+    if (mainForm) {
+        mainForm.addEventListener('submit', function(e) {
+            window.examEnrollmentSyncSignature();
+            var ok = hiddenInput.value !== '' || (existingInput && existingInput.value === '1');
+            if (!ok) {
+                e.preventDefault();
+                alert('Semnează în chenar înainte de trimitere.');
+            }
+        });
+    }
+})();
+</script>
+<script>
+(function() {
+    var priorUni = document.getElementById('exam-field-absolvit_alta_universitate');
+    var priorUniDetail = document.getElementById('exam-field-facultate_anterioara');
+    var iagUsed = document.getElementById('exam-field-iag_utilizat');
+    var iagFields = ['iag_instrument', 'iag_scop', 'iag_data_interactiune'].map(function(id) {
+        return document.getElementById('exam-field-' + id);
+    });
+    function syncExamConditionalFields() {
+        if (priorUni && priorUniDetail) {
+            var showPrior = priorUni.value === 'da';
+            priorUniDetail.closest('.col-12, .col-md-6').style.display = showPrior ? '' : 'none';
+            priorUniDetail.required = showPrior;
+        }
+        if (iagUsed) {
+            var showIag = iagUsed.value === 'da';
+            iagFields.forEach(function(el) {
+                if (!el) return;
+                el.closest('.col-12, .col-md-6').style.display = showIag ? '' : 'none';
+                el.required = showIag;
+            });
+        }
+    }
+    if (priorUni) priorUni.addEventListener('change', syncExamConditionalFields);
+    if (iagUsed) iagUsed.addEventListener('change', syncExamConditionalFields);
+    syncExamConditionalFields();
+})();
+</script>
+<script>
+(function() {
+    var wizardPromoYearStart = 2024;
+    var canvas = document.getElementById('student-signature-pad');
+    var clearBtn = document.getElementById('student-signature-clear');
+    var submitForm = document.getElementById('student-submit-form');
+    var applyForm = document.getElementById('student-apply-signature-form');
+    var hiddenApplyInput = document.getElementById('student-signature-data-apply');
+    var existingInput = document.getElementById('student-signature-existing');
+    var phoneReadyInput = document.getElementById('validation-phone-ready');
+    var pdfReadyInput = document.getElementById('validation-pdf-ready');
+    var fallbackReadyInput = document.getElementById('validation-fallback-ready');
+    var studyCycleSelect = document.getElementById('wizard-study-cycle');
+    var studyProgramSelect = document.getElementById('wizard-study-program');
+    var wizardPromoHint = document.getElementById('wizard-promo-hint');
+    var studyProgramOptions = {
+        licenta: ['Economia Agroalimentara si a Mediului'],
+        masterat: ['EAAA', 'MPDDR', 'DDAOE']
+    };
+    function updateWizardPromoHint() {
+        if (!wizardPromoHint || !studyCycleSelect) return;
+        var y = wizardPromoYearStart;
+        if (y < 1990 || y > 2100) {
+            wizardPromoHint.textContent = '';
+            return;
+        }
+        var isM = studyCycleSelect.value === 'masterat';
+        var span = isM ? 2 : 3;
+        wizardPromoHint.textContent = (isM ? 'Masterat (2 ani)' : 'Licență (3 ani)') + ': în PDF promoția va fi ' + y + '–' + (y + span) + ' (după ciclul selectat; anul vine din datele contului).';
+    }
+    function syncStudyProgramOptions() {
+        if (!studyCycleSelect || !studyProgramSelect) return;
+        var cycle = studyCycleSelect.value === 'masterat' ? 'masterat' : 'licenta';
+        var previous = studyProgramSelect.value;
+        var options = studyProgramOptions[cycle] || studyProgramOptions.licenta;
+        studyProgramSelect.innerHTML = '';
+        options.forEach(function(name) {
+            var opt = document.createElement('option');
+            opt.value = name;
+            opt.textContent = name;
+            if (name === previous) {
+                opt.selected = true;
+            }
+            studyProgramSelect.appendChild(opt);
+        });
+        if (!options.includes(previous)) {
+            studyProgramSelect.value = options[0];
+        }
+        updateWizardPromoHint();
+    }
+    if (studyCycleSelect) {
+        studyCycleSelect.addEventListener('change', syncStudyProgramOptions);
+        syncStudyProgramOptions();
+    }
+    if (!canvas || !clearBtn || !applyForm || !hiddenApplyInput) {
+        document.querySelectorAll('.student-cancel-form').forEach(function(form) {
+            var panel = form.querySelector('.student-cancel-panel');
+            var openBtn = form.querySelector('.student-cancel-open');
+            var cancelBtn = form.querySelector('.student-cancel-cancel');
+            if (!panel || !openBtn) return;
+            openBtn.addEventListener('click', function() {
+                panel.classList.remove('d-none');
+                openBtn.classList.add('d-none');
+            });
+            if (cancelBtn) {
+                cancelBtn.addEventListener('click', function() {
+                    panel.classList.add('d-none');
+                    openBtn.classList.remove('d-none');
+                });
+            }
+        });
+        return;
+    }
+
+    var ctx = canvas.getContext('2d');
+    var drawing = false;
+    var hasStroke = false;
+
+    function pointFromEvent(e) {
+        var rect = canvas.getBoundingClientRect();
+        var touch = (e.touches && e.touches[0]) || (e.changedTouches && e.changedTouches[0]) || null;
+        var clientX = touch ? touch.clientX : e.clientX;
+        var clientY = touch ? touch.clientY : e.clientY;
+        return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+    function startDraw(e) {
+        drawing = true;
+        var p = pointFromEvent(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        e.preventDefault();
+    }
+    function moveDraw(e) {
+        if (!drawing) return;
+        var p = pointFromEvent(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.strokeStyle = '#102a43';
+        ctx.lineWidth = 2;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.stroke();
+        hasStroke = true;
+        e.preventDefault();
+    }
+    function endDraw(e) {
+        if (!drawing) return;
+        drawing = false;
+        e.preventDefault();
+    }
+    function clearCanvas() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasStroke = false;
+        hiddenApplyInput.value = '';
+    }
+
+    canvas.addEventListener('mousedown', startDraw);
+    canvas.addEventListener('mousemove', moveDraw);
+    window.addEventListener('mouseup', endDraw);
+    canvas.addEventListener('touchstart', startDraw, { passive: false });
+    canvas.addEventListener('touchmove', moveDraw, { passive: false });
+    canvas.addEventListener('touchend', endDraw, { passive: false });
+    clearBtn.addEventListener('click', clearCanvas);
+
+    applyForm.addEventListener('submit', function(e) {
+        if (!hasStroke) {
+            e.preventDefault();
+            alert('Semnează în chenar înainte să aplici semnătura.');
+            return;
+        }
+        hiddenApplyInput.value = canvas.toDataURL('image/png');
+    });
+
+    if (submitForm && existingInput) {
+        submitForm.addEventListener('submit', function(e) {
+            if (hasStroke) {
+                e.preventDefault();
+                alert('Ai desenat o semnătură nouă. Apasă mai întâi „Aplică semnătura și actualizează preview-ul”.');
+                return;
+            }
+            var issues = [];
+            if (existingInput.value !== '1') {
+                issues.push('- aplică semnătura studentului (pasul 3)');
+            }
+            if (phoneReadyInput && phoneReadyInput.value !== '1') {
+                issues.push('- completează numărul de telefon');
+            }
+            if (pdfReadyInput && pdfReadyInput.value !== '1') {
+                issues.push('- regenerează PDF-ul cererii');
+            }
+            if (fallbackReadyInput && fallbackReadyInput.value !== '1') {
+                issues.push('- completează Tema 1 și Tema 2 pentru secțiunea „NU obține aviz”');
+            }
+            if (issues.length === 0) {
+                return;
+            }
+            e.preventDefault();
+            alert('Nu poți trimite încă cererea. Rezolvă mai întâi:\n' + issues.join('\n'));
+        });
+    }
+
+    document.querySelectorAll('.student-cancel-form').forEach(function(form) {
+        var panel = form.querySelector('.student-cancel-panel');
+        var openBtn = form.querySelector('.student-cancel-open');
+        var cancelBtn = form.querySelector('.student-cancel-cancel');
+        if (!panel || !openBtn) return;
+        openBtn.addEventListener('click', function() {
+            panel.classList.remove('d-none');
+            openBtn.classList.add('d-none');
+        });
+        if (cancelBtn) {
+            cancelBtn.addEventListener('click', function() {
+                panel.classList.add('d-none');
+                openBtn.classList.remove('d-none');
+            });
+        }
+    });
+})();
+</script>
+<footer class="app-footer">
+    <div class="container footer-inner">
+        <div class="footer-meta">
+            <div class="footer-title">Platforma S-ALD (Sistem de Alegere a Lucrarilor de Disertatie si licenta) | EAM</div>
+            <div>Creată de <strong>Zapp Telecom (Departamentul Retele Speciale si Sisteme Informatice)</strong> și <strong>EAM</strong></div>
+            <div class="footer-note">© 2026 · Toate drepturile rezervate</div>
+        </div>
+        <div class="d-flex align-items-center gap-2 gap-md-3 flex-wrap footer-logos">
+            <a href="https://zapptelecom.ro/" target="_blank" rel="noopener" class="footer-logo-link">
+                <img src="./Licenta - S-ALD_files/logo.png" alt="Zapp Telecom" class="footer-logo" width="132" height="46" loading="lazy" decoding="async">
+            </a>
+            <a href="https://zapptelecom.ro/" target="_blank" rel="noopener" class="footer-logo-link">
+                <img src="./Licenta - S-ALD_files/logodrssi.png" alt="Departamentul Retele Speciale si Sisteme Informatice" class="footer-logo footer-logo-drssi" width="46" height="46" loading="lazy" decoding="async">
+            </a>
+            <a href="https://eam.ase.ro/" target="_blank" rel="noopener" class="footer-logo-link">
+                <img src="./Licenta - S-ALD_files/cropped-logo-blue.jpg" alt="EAM" class="footer-logo" width="132" height="46" loading="lazy" decoding="async">
+            </a>
+            <a href="https://ase.ro/" target="_blank" rel="noopener" class="footer-logo-link">
+                <img src="./Licenta - S-ALD_files/Logo-ASE-blue-600x320.png.webp" alt="ASE" class="footer-logo footer-logo-ase" width="188" height="50" loading="lazy" decoding="async">
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+
+<div class="tour-overlay"></div><div class="tour-popover"></div></body></html>

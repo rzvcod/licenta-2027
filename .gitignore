@@ -1,0 +1,4 @@
+# Cărțile întregi și articolele în PDF rămân doar local (mari + drepturi de autor)
+surse/pdf/
+.DS_Store
+~$*
