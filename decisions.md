@@ -6,7 +6,8 @@ Doar ce am spus eu (sau coordonatoarea, în scris). Cel mai nou sus.
 
 | Data | Ce | Cine |
 |---|---|---|
-| 2026-12-04 | Încep licența **de acum, puțin câte puțin**, cu capitolul I (1.1 și 1.2), cum scrie în mailul coordonatoarei | eu („Ea mi-a zis să încep de acum ușor, ușor cu ce ai văzut în mail") |
+| 2026-12-04 | Fișierele repo-ului sunt **în română**; în research pot apărea surse în engleză | eu („Da, cam tot ce o să fie în română pe partea asta") |
+| 2026-12-04 | Încep licența **de acum, puțin câte puțin**, cu capitolul I (1.1 și 1.2), cum scrie în mailul coordonatoarei din 26 nov | eu („Ea mi-a zis să încep de acum ușor, ușor cu ce ai văzut în mail") |
 | 2026-12-04 | **Cuprinsul** e cel propus de coordonatoare (`cuprins.md`); 2.2 rămâne de stabilit cu ea | coordonatoarea (mail) |
 | 2026-12-04 | Ciornele stau **în repo**, un fișier pe capitol; Word-ul se face la final, pe formatul cerut | eu („Ciornele pot fi în repo, da") |
 | 2026-12-04 | Research: Google Scholar și altele de felul ăsta, plus cartea Kotler & Keller dată de coordonatoare | eu |
@@ -17,7 +18,6 @@ Doar ce am spus eu (sau coordonatoarea, în scris). Cel mai nou sus.
 
 | Data | Propunere | Unde ar schimba |
 |---|---|---|
-| 2026-12-04 | **Propunere:** fișierele repo-ului sunt în română (lucrarea e în română, sursele la fel), nu în engleză ca în `infinite-time` | tot repo-ul |
 | 2026-12-04 | **Propunere pentru 2.2** (de discutat cu coordonatoarea, nu acum): o analiză pe date publice de social media, aleasă dintre (a) Google Trends: cum au evoluat căutările despre alimente legate de social media în România; (b) conturile unor branduri alimentare din România pe TikTok/Instagram: abonați, like-uri, comentarii, ce postări merg; (c) cuvintele folosite în comentarii despre alimente. Ea a cerut asta explicit („lucrand in domeniu, poti face o astfel de cercetare") | 2.2, `studiu/` |
 
 ## Contradicții (C1, C2, …)
@@ -34,7 +34,7 @@ Singurul loc pentru lucrurile necunoscute. Când un fapt se confirmă, se scrie 
 
 | Fapt | De ce contează | De unde aflăm |
 |---|---|---|
-| Data mailului cu cuprinsul | Datarea corectă în `coordonator/` | eu (nu e în Gmail-ul conectat; probabil mailul ASE) |
+| ✅ Data mailului cu cuprinsul | Datarea corectă în `coordonator/` | **Închis 4 dec (eu):** primit pe mailul ASE pe 26 nov 2026 |
 | Editura, orașul și anul ediției românești Kotler & Keller | Rândul din bibliografie | catalogul unei biblioteci / coordonatoarea |
 | Facultatea noastră (EAM) are un ghid propriu care diferă de ghidul ASE de bune practici (Harvard, Times New Roman 12, ~40 p.)? | Cum arată fiecare citare și pagina | coordonatoarea / secretariat |
 | Termenul de predare a licenței și termenele pe capitole | Planificarea în `infinite-time` | coordonatoarea / secretariat |

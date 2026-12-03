@@ -23,3 +23,7 @@
 
 - **Eu:** „Numele OK." Documentul „Stabilire schematică licență" de pe desktop; ghidul de bune practici al lui Vasile Dinu (https://mefc.ase.ro/wp-content/uploads/2021/01/Ghid-de-bune-practici-A4.pdf); alte documente îmi aduc aminte pe parcurs. Chat-ul cu profesoara e mailul, acum nu e nimic de exportat. Ciornele pot fi în repo. Profesoara a zis să încep de acum, puțin câte puțin; mi-a trimis cuprinsul și un PDF (Kotler & Keller). Google Scholar și alte unelte de research. Am creat repo-ul pe GitHub, fără README.
 - **Claude a făcut:** repo-ul `~/licenta` cu regulile, cuprinsul, mailul transcris, notițele din Zoom-ul din 28 oct, fișa cărții Kotler (cap. 6 pe pagini, pentru 1.1 și 1.2), regulile din ghid, scheletul capitolelor.
+
+### Vineri 4 dec 2026, mai târziu
+
+- **Eu:** mailul cu cuprinsul a venit pe mailul ASE, pe 26 noiembrie. „Ți-am dat deja tot, practic." Repo-ul e în română; la research pot apărea surse în engleză. Orele pe săptămână pentru licență nu se planifică acum (nu urmez planul de sezon în perioada asta).

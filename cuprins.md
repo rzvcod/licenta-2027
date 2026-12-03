@@ -1,6 +1,6 @@
 # Cuprins
 
-Propus de coordonatoare prin mail (data: vezi Fapte deschise în `decisions.md`). Textul ei exact: `coordonator/2026-12-mail-cuprins.md`.
+Propus de coordonatoare prin mail, joi 26 nov 2026 (mailul ASE). Textul ei exact: `coordonator/2026-11-26-mail-cuprins.md`.
 Schimbările de cuprins sunt MARI: doar cu OK-ul meu și, unde e cazul, al coordonatoarei.
 
 | Parte | Titlu | Stare | Fișier |

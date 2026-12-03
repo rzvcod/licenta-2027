@@ -1,6 +1,6 @@
 # Mail de la coordonatoare: cuprinsul + începem cu capitolul I
 
-**De la:** Prof. Andreea Raluca Ion · **Data:** de confirmat (decembrie 2026; vezi Fapte deschise) · **Primit de la mine în chat:** 4 dec 2026 (captură de ecran)
+**De la:** Prof. Andreea Raluca Ion · **Data:** joi 26 nov 2026, pe mailul ASE · **Primit de la mine în chat:** 4 dec 2026 (captură de ecran)
 **Atașament:** cartea Kotler & Keller, *Managementul marketingului* (PDF) → `surse/pdf/Kotler-Keller-Managementul-Mark.pdf`
 
 ## Textul mailului (transcris din captură, fără diacritice, ca în original)
