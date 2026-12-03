@@ -7,7 +7,7 @@
 | Ce | Stare |
 |---|---|
 | Faza | Capitolul I: 1.1 și 1.2 din Kotler & Keller cap. 6 |
-| Următorul pas | Citim cap. 6 (p. 261–286) → fișa Kotler → planul pentru 1.1 → ciorna 1.1 |
+| Următorul pas | Aprobi planul pentru 1.1 (`capitole/01-cadrul-teoretic.md`) → ciorna 1.1 |
 | Gata | Repo-ul (4 dec 2026), cuprinsul de la coordonatoare |
 | Necunoscute | Fapte deschise în `decisions.md` |
 | Actualizat | 2026-12-04 |
@@ -27,3 +27,9 @@
 ### Vineri 4 dec 2026, mai târziu
 
 - **Eu:** mailul cu cuprinsul a venit pe mailul ASE, pe 26 noiembrie. „Ți-am dat deja tot, practic." Repo-ul e în română; la research pot apărea surse în engleză. Orele pe săptămână pentru licență nu se planifică acum (nu urmez planul de sezon în perioada asta).
+
+### Vineri 4 dec 2026: cap. 6 citit, planul pentru 1.1
+
+- **Eu:** citește Kotler & Keller cap. 6, p. 261–286, completează fișa cărții cu ideile și paginile, arată-mi planul pentru 1.1 (4–6 idei, fiecare cu sursa ei); ciorna doar după ce aprob planul.
+- **Claude a făcut:** a citit p. 260–287 din PDF (și figura 6.1 pe pagină); a completat fișa cu ideile parafrazate, paginile și trei citate exacte; a propus planul pentru 1.1 în șase idei (în `capitole/01-cadrul-teoretic.md` și la Propuneri). A găsit o nepotrivire în carte (trei factori la p. 261, patru în figura 6.1 de la p. 277) și un indiciu pentru ediție („ED 5" în subsolul paginilor).
+

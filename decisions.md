@@ -18,6 +18,10 @@ Doar ce am spus eu (sau coordonatoarea, în scris). Cel mai nou sus.
 
 | Data | Propunere | Unde ar schimba |
 |---|---|---|
+| 2026-12-04 | **Planul pentru 1.1** în șase idei, toate din Kotler & Keller cap. 6 (conceptul + modelul stimul–reacție; factorii culturali; sociali; personali; psihologici; încheiere spre 1.2). Detaliat în `capitole/01-cadrul-teoretic.md` | 1.1 |
+| 2026-12-04 | **Patru grupe de factori în 1.1** (culturali, sociali, personali, psihologici), cum arată figura 6.1 (p. 277), nu trei + procesele psihologice separat, cum scrie textul de la p. 261. Se spune în text că sunt după figură | 1.1 |
+| 2026-12-04 | **Teoria din Kotler, exemplele și datele și din surse recente.** Exemplele cărții sunt americane, din 2000–2004; pentru o licență din 2027 merită 1–2 surse recente (Google Scholar) la factorii sociali și psihologici, legate de alimente. Se caută înainte de ciornă, cu fișă pe sursă | 1.1, `cercetare/fise/` |
+| 2026-12-04 | **Lungimea lui 1.1: cam 4–5 pagini.** Calcul: licența are cam 40 de pagini, teoria 30–50% (ghidul, p. 7, 10), cap. I are trei subcapitole. Se schimbă dacă coordonatoarea dă altă cifră (Fapte deschise) | 1.1 |
 | 2026-12-04 | **Propunere pentru 2.2** (de discutat cu coordonatoarea, nu acum): o analiză pe date publice de social media, aleasă dintre (a) Google Trends: cum au evoluat căutările despre alimente legate de social media în România; (b) conturile unor branduri alimentare din România pe TikTok/Instagram: abonați, like-uri, comentarii, ce postări merg; (c) cuvintele folosite în comentarii despre alimente. Ea a cerut asta explicit („lucrand in domeniu, poti face o astfel de cercetare") | 2.2, `studiu/` |
 
 ## Contradicții (C1, C2, …)
@@ -35,7 +39,7 @@ Singurul loc pentru lucrurile necunoscute. Când un fapt se confirmă, se scrie 
 | Fapt | De ce contează | De unde aflăm |
 |---|---|---|
 | ✅ Data mailului cu cuprinsul | Datarea corectă în `coordonator/` | **Închis 4 dec (eu):** primit pe mailul ASE pe 26 nov 2026 |
-| Editura, orașul și anul ediției românești Kotler & Keller | Rândul din bibliografie | catalogul unei biblioteci / coordonatoarea |
+| Editura, orașul și anul ediției românești Kotler & Keller (indiciu din PDF, 4 dec: subsolul paginilor scrie „ED 5”, culegere 27.10.2005) | Rândul din bibliografie și fiecare citare din text („Kotler și Keller, [an]”) | catalogul unei biblioteci / coordonatoarea |
 | Facultatea noastră (EAM) are un ghid propriu care diferă de ghidul ASE de bune practici (Harvard, Times New Roman 12, ~40 p.)? | Cum arată fiecare citare și pagina | coordonatoarea / secretariat |
 | Termenul de predare a licenței și termenele pe capitole | Planificarea în `infinite-time` | coordonatoarea / secretariat |
 | Lungimea: ghidul zice cam 40 de pagini; coordonatoarea are altă cifră? | Cât scriem la fiecare subcapitol | coordonatoarea |
