@@ -17,7 +17,7 @@ Lucrarea mea de licență, scrisă împreună cu Claude. Claude face research, s
 2. **Nicio sursă inventată.** Fiecare citare din text trimite la o fișă din `cercetare/fise/`, făcută după ce sursa a fost deschisă și citită (PDF, Google Scholar, site-ul revistei). Dacă un detaliu nu e verificat (an, editură, pagină), scrie „de verificat" și întreabă-mă. Nu completa din memorie.
 3. **Parafrazează, nu copia.** Textul din capitole e scris cu cuvinte noi, cu sursa citată. Citatele exacte sunt scurte, între ghilimele, cu pagina. Niciun paragraf preluat dintr-o carte sau un articol.
 4. **Se vede cine a scris ce.** Claude scrie ciorna, eu o rescriu. Fiecare commit spune clar: „Claude: ciornă 1.1" sau „Eu: am rescris 1.1". La final pot arăta oricând cum s-a născut textul.
-5. **Stil impersonal** (cerut de coordonatoare): „s-a analizat", nu „am analizat". Română cu diacritice.
+5. **Forma și citarea după ghid** (`facultate/reguli.md`): autor-dată (Harvard), fără note de subsol pentru citări. **Stil impersonal** (cerut de coordonatoare): „s-a analizat", nu „am analizat". Română cu diacritice.
 6. **Interviu în runde mici.** Întrebări numerotate, la care pot răspunde de pe telefon. Doar ce schimbă lucrarea.
 7. **Propunere vs. decizie.** Doar ce am spus eu e decizie. Sugestiile lui Claude se marchează **Propunere** până confirm.
 8. **Limba.** Răspunde în limba în care scriu. Fișierele din repo sunt în română (lucrarea e în română).

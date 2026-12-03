@@ -36,8 +36,10 @@ Singurul loc pentru lucrurile necunoscute. Când un fapt se confirmă, se scrie 
 |---|---|---|
 | Data mailului cu cuprinsul | Datarea corectă în `coordonator/` | eu (nu e în Gmail-ul conectat; probabil mailul ASE) |
 | Editura, orașul și anul ediției românești Kotler & Keller | Rândul din bibliografie | catalogul unei biblioteci / coordonatoarea |
-| Stilul de citare și formatarea cerute de **facultatea noastră** (EAM), dacă diferă de ghidul de bune practici | Cum arată fiecare citare și pagina | ghidul facultății / coordonatoarea |
+| Facultatea noastră (EAM) are un ghid propriu care diferă de ghidul ASE de bune practici (Harvard, Times New Roman 12, ~40 p.)? | Cum arată fiecare citare și pagina | coordonatoarea / secretariat |
 | Termenul de predare a licenței și termenele pe capitole | Planificarea în `infinite-time` | coordonatoarea / secretariat |
-| Lungimea cerută (pagini) | Cât scriem la fiecare subcapitol | ghid / coordonatoarea |
+| Lungimea: ghidul zice cam 40 de pagini; coordonatoarea are altă cifră? | Cât scriem la fiecare subcapitol | coordonatoarea |
 | Titlul final: „alimente" (tema) sau „produse agroalimentare" (cap. III) | Pagina de titlu, consecvența | coordonatoarea |
+| Ghidul e neclar: de unde începe numerotarea paginilor; bibliografia doar cu lucrările citate sau și cu cele consultate; ordinea listei de tabele și a listei de figuri | Forma finală a lucrării | coordonatoarea (`facultate/reguli.md`, ultima secțiune) |
+| Facultatea are reguli despre folosirea AI în licență? | Cum declarăm ajutorul lui Claude, dacă e nevoie | regulamentul ASE / coordonatoarea |
 | Verificarea de similitudine: ce program, ce prag | Cât de atenți suntem la parafrazare | ghid / regulament |
