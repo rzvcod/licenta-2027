@@ -6,6 +6,7 @@ Doar ce am spus eu (sau coordonatoarea, în scris). Cel mai nou sus.
 
 | Data | Ce | Cine |
 |---|---|---|
+| 2026-12-04 | **Planul pentru 1.1** în șase idei, din Kotler & Keller cap. 6: conceptul + modelul stimul–reacție; factorii culturali; sociali; personali; psihologici; încheiere spre 1.2. Odată cu el, **patru grupe de factori**, ca în figura 6.1 (p. 277) | eu („Da, scrie ciorna”, la planul care avea patru grupe) |
 | 2026-12-04 | Fișierele repo-ului sunt **în română**; în research pot apărea surse în engleză | eu („Da, cam tot ce o să fie în română pe partea asta") |
 | 2026-12-04 | Încep licența **de acum, puțin câte puțin**, cu capitolul I (1.1 și 1.2), cum scrie în mailul coordonatoarei din 26 nov | eu („Ea mi-a zis să încep de acum ușor, ușor cu ce ai văzut în mail") |
 | 2026-12-04 | **Cuprinsul** e cel propus de coordonatoare (`cuprins.md`); 2.2 rămâne de stabilit cu ea | coordonatoarea (mail) |
@@ -18,9 +19,7 @@ Doar ce am spus eu (sau coordonatoarea, în scris). Cel mai nou sus.
 
 | Data | Propunere | Unde ar schimba |
 |---|---|---|
-| 2026-12-04 | **Planul pentru 1.1** în șase idei, toate din Kotler & Keller cap. 6 (conceptul + modelul stimul–reacție; factorii culturali; sociali; personali; psihologici; încheiere spre 1.2). Detaliat în `capitole/01-cadrul-teoretic.md` | 1.1 |
-| 2026-12-04 | **Patru grupe de factori în 1.1** (culturali, sociali, personali, psihologici), cum arată figura 6.1 (p. 277), nu trei + procesele psihologice separat, cum scrie textul de la p. 261. Se spune în text că sunt după figură | 1.1 |
-| 2026-12-04 | **Teoria din Kotler, exemplele și datele și din surse recente.** Exemplele cărții sunt americane, din 2000–2004; pentru o licență din 2027 merită 1–2 surse recente (Google Scholar) la factorii sociali și psihologici, legate de alimente. Se caută înainte de ciornă, cu fișă pe sursă | 1.1, `cercetare/fise/` |
+| 2026-12-04 | **Teoria din Kotler, exemplele și datele și din surse recente.** Exemplele cărții sunt americane, din 2000–2004; pentru o licență din 2027 merită 1–2 surse recente (Google Scholar) la factorii sociali și psihologici, legate de alimente. Ciorna 1 s-a scris doar din Kotler (4 dec, la cererea ta); sursele recente se caută după, cu fișă pe sursă, și intră la rescriere | 1.1, `cercetare/fise/` |
 | 2026-12-04 | **Lungimea lui 1.1: cam 4–5 pagini.** Calcul: licența are cam 40 de pagini, teoria 30–50% (ghidul, p. 7, 10), cap. I are trei subcapitole. Se schimbă dacă coordonatoarea dă altă cifră (Fapte deschise) | 1.1 |
 | 2026-12-04 | **Propunere pentru 2.2** (de discutat cu coordonatoarea, nu acum): o analiză pe date publice de social media, aleasă dintre (a) Google Trends: cum au evoluat căutările despre alimente legate de social media în România; (b) conturile unor branduri alimentare din România pe TikTok/Instagram: abonați, like-uri, comentarii, ce postări merg; (c) cuvintele folosite în comentarii despre alimente. Ea a cerut asta explicit („lucrand in domeniu, poti face o astfel de cercetare") | 2.2, `studiu/` |
 
