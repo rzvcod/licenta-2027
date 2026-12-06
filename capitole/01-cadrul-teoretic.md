@@ -2,7 +2,7 @@
 
 ## 1.1. Comportamentul de cumpărare – concept și factori de influență
 
-> **Ciornă 1 (Claude, vineri 4 dec 2026), de rescris de tine.** Scrisă după planul aprobat pe 4 dec, doar din Kotler & Keller, cap. 6 (fișa: `cercetare/fise/kotler-keller-managementul-marketingului.md`). „[an]" = anul ediției, încă de verificat (Fapte deschise). Notele pentru rescriere sunt la finalul subcapitolului.
+> **Ciornă 1 (Claude, vineri 4 dec 2026).** O rescrii când hotărăști tu. Scrisă după planul aprobat pe 4 dec, doar din Kotler & Keller, cap. 6 (fișa: `cercetare/fise/kotler-keller-managementul-marketingului.md`). „[an]" = anul ediției, încă de verificat (Fapte deschise). Notele pentru rescriere sunt la finalul subcapitolului.
 
 Comportamentul consumatorului este, în accepțiunea lui Kotler și Keller ([an], p. 260), un domeniu de studiu care „se ocupă de modul în care indivizii, grupurile și organizațiile selectează, cumpără, utilizează și se debarasează de bunurile, serviciile, ideile sau experiențele care le satisfac nevoile și dorințele". Definiția arată că actul de cumpărare nu se reduce la momentul plății: el începe cu alegerea dintre variante și continuă cu folosirea produsului și cu renunțarea la acesta. Aceiași autori vorbesc despre „comportamentul de cumpărare al unui consumator" atunci când analizează forțele care îl modelează (Kotler și Keller, [an], p. 261), iar în lucrarea de față termenul este folosit în acest sens.
 

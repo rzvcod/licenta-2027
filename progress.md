@@ -7,10 +7,11 @@
 | Ce | Stare |
 |---|---|
 | Faza | Capitolul I: 1.1 și 1.2 din Kotler & Keller cap. 6 |
-| Următorul pas | Rescrii ciorna 1.1 (`capitole/01-cadrul-teoretic.md`) · Claude: surse recente pentru 1.1 (dacă spui da), apoi 1.2 |
+| Am de făcut (cu sursă) | Nimic urgent. Capitolul I (1.1, apoi 1.2), fără termen: Claude scrie ciornele, eu le citesc (mailul coordonatoarei, joi 26 nov). Rescrierea: când hotărăsc eu (regula 4) |
+| Propuneri Claude | Ciorna 1.2 · surse recente pentru 1.1 · întrebările pentru coordonatoare din „Fapte deschise” |
 | Gata | Repo-ul (4 dec 2026), cuprinsul de la coordonatoare |
 | Necunoscute | Fapte deschise în `decisions.md` |
-| Actualizat | 2026-12-04 |
+| Actualizat | 2026-12-07 |
 
 ## Jurnal
 
@@ -38,3 +39,7 @@
 - **Eu:** „Da, scrie ciorna" (planul pentru 1.1 aprobat, cu patru grupe de factori).
 - **Claude a făcut:** ciorna 1 a subcapitolului 1.1 (circa 2.100 de cuvinte, cam 5 pagini), numai din Kotler & Keller cap. 6, cu citare autor-dată și pagina la fiecare idee, stil impersonal, fraze sub 40 de cuvinte. Figura nr. 1 e descrisă, de refăcut în Word. Planul a trecut la Decis. Sursele recente rămân Propunere.
 
+### Sâmbătă 5 dec – luni 7 dec 2026: regula 12
+
+- **Eu:** „chiar trebuie să rescriu acum tot asta? Mi-a zis doamna?” Apoi: regula trebuie îmbunătățită ca să nu primesc sarcini pe care nu le cere doamna sau eu; „Da, aplică ce trebuie.”
+- **Claude a făcut:** regula 12 în `CLAUDE.md` (sarcini doar cu sursă: ce · cum · până când · de unde vine); „Următorul pas” împărțit în „Am de făcut (cu sursă)” și „Propuneri Claude”; scos „de rescris” din cuprins și din antetul ciornei.

@@ -24,13 +24,14 @@ Lucrarea mea de licență, scrisă împreună cu Claude. Claude face research, s
 9. **Datele.** Fusul orar Europe/Bucharest. Scrie data exactă („joi 10 dec"), niciodată „săptămâna asta". Verifică data reală.
 10. **Contradicții (C1, C2, …).** Când ceva nou (mesajul meu, un mail al coordonatoarei, o regulă din ghid) contrazice ce scrie în fișiere, primește următorul număr în tabelul „Contradicții" din `decisions.md` și apare în chat pe rândul lui: „**C3 e o contradicție:** … **Întrebare:** …?". Rămâne deschisă până răspund. Nu se suprascrie nimic în tăcere.
 11. **Fapte deschise.** Orice lucru necunoscut (un termen, o regulă de formatare) stă într-un singur loc: tabelul „Fapte deschise" din `decisions.md`. Întreabă-mă când contează.
+12. **Sarcini pentru mine: doar cu sursă.** Claude îmi dă o sarcină doar dacă vine de la coordonatoare (citează mailul sau Zoom-ul) sau de la mine (citează ce am zis). Fiecare sarcină are patru rânduri: **Ce** (exact) · **Cum** (pașii, fișierul) · **Până când** (doar un termen dat de ea sau de mine; altfel „fără termen”) · **De unde vine**. O regulă din acest fișier care nu spune „când” nu devine „acum”. Tot restul e **Propunere**.
 
 ## Cum lucrăm la un subcapitol
 
 1. **Sursele întâi.** Claude caută și citește (cartea dată de coordonatoare, Google Scholar, articole), face o fișă pe sursă în `cercetare/fise/` și o adaugă în `bibliografie.md`.
 2. **Planul subcapitolului.** 4–6 idei în ordine, fiecare cu sursa ei. Eu îl aprob sau îl schimb.
 3. **Ciorna.** Claude o scrie în `capitole/`, cu citările la locul lor.
-4. **Eu rescriu.** Direct în fișier sau îi spun lui Claude ce să schimbe.
+4. **Eu rescriu, când hotărăsc eu.** Direct în fișier sau îi spun lui Claude ce să schimbe.
 5. **Verificarea.** Claude verifică subcapitolul față de ghid (citări, stil, lungime) și față de cuprins.
 6. **Coordonatoarea.** Când un capitol e gata, se face Word-ul și i-l trimit eu.
 
