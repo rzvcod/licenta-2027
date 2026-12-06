@@ -83,6 +83,72 @@ Ideile sunt **parafrazate** (cuvintele lui Claude, nu ale cărții). Ce e între
 
 - Procesele psihologice ajută la înțelegerea deciziei; tabelul 6.2 (p. 286) dă întrebările „cine, ce, când, unde, cum, de ce". Modelul în cinci etape începe la p. 286–287 (figura 6.4); consumatorul poate sări etape la cumpărăturile obișnuite (exemplul pastei de dinți, p. 287). **Asta e materia pentru 1.2.**
 
+### Partea pentru 1.2: p. 286–306 (citit de Claude din PDF, luni 7 dec 2026)
+
+Aceleași reguli ca mai sus: idei parafrazate, citatele exacte între „…" cu pagina, paginile tipărite în carte. Exemplele sunt tot americane, din anii 2000–2004.
+
+#### Introducerea modelului (p. 286–287)
+
+- Marketerii își pun întrebările „cine, ce, când, unde, cum și de ce" despre cumpărător (tabelul 6.2, p. 286, după Belch și Belch, 2003). Firmele încearcă să înțeleagă toată experiența clientului: aflarea despre produs, alegerea, folosirea și debarasarea (p. 286).
+- Modelul în cinci etape (figura 6.4, p. 287): recunoașterea problemei, căutarea informațiilor, evaluarea variantelor, decizia de cumpărare, comportamentul postcumpărare. Procesul începe cu mult înainte de achiziție și are urmări mult după ea (p. 287).
+- Etapele nu sunt parcurse mereu toate: la produsele cumpărate din obișnuință (pasta de dinți) consumatorul trece direct de la nevoie la decizie. Modelul complet descrie o achiziție nouă, cu implicare mare (p. 287).
+
+#### Recunoașterea problemei (p. 287–288)
+
+- Procesul pornește când cumpărătorul simte o nevoie. Ea vine din interior (foame, sete, care trec de un prag și devin imbold) sau din exterior (mașina vecinului, o reclamă) (p. 287).
+- Exemplu alimentar: Krispy Kreme aprinde semnul „HOT NOW" când iese un lot nou de gogoși (p. 287).
+- Marketerii caută împrejurările care declanșează nevoia; contează mai ales la achizițiile discreționare (lux, vacanțe, divertisment) (p. 287–288).
+
+#### Căutarea informațiilor (p. 288–290)
+
+- Două niveluri: atenția sporită (omul devine doar mai receptiv) și căutarea activă (citește, întreabă prietenii, intră online, merge prin magazine) (p. 288).
+- Patru tipuri de surse: personale (familie, prieteni, vecini, cunoștințe), comerciale (publicitate, site-uri, vânzători, ambalaje), publice (mass-media, organizații de evaluare), experiențiale (manevrarea și folosirea produsului) (p. 288).
+- Cele mai multe informații vin din surse comerciale, dar cele mai eficace sunt cele personale și cele publice independente. Sursele comerciale informează, cele personale confirmă și evaluează (p. 288).
+- Internetul a schimbat căutarea: consumatori tradiționali, ciberconsumatori și consumatori hibrizi; majoritatea sunt hibrizi. Oamenii vor în continuare să pipăie roșiile (p. 288–289).
+- Zagat: ghiduri de restaurante făcute din notele a mii de recenzenți, apoi o comunitate online de recenzenți (p. 289).
+- Mulțimile succesive (figura 6.5, p. 289): mulțimea totală → cunoscută → considerată → de alegere → decizia. Firma trebuie să intre în fiecare (p. 289–290).
+- Exemple alimentare: iaurturile așezate pe raft după marcă îi fac pe oameni să aleagă întâi marca, cele așezate după aromă îi fac să aleagă întâi aroma (Danone, Yoplait); supermarketurile australiene așază carnea după felul în care se gătește, iar australienii cumpără o varietate mai mare de carne (p. 290).
+- Firma ar trebui să afle de unde au auzit prima dată clienții de marcă și ce surse contează pentru ei (p. 290).
+
+#### Evaluarea variantelor (p. 290–296)
+
+- Nu există un singur proces de evaluare; modelele actuale îl văd ca pe unul cognitiv, în mare parte conștient și rațional (p. 290).
+- Consumatorul vrea să-și satisfacă o nevoie, caută anumite avantaje și vede produsul ca pe o sumă de atribute (p. 290–291). Atributele importante diferă pe categorii; piața se poate segmenta după ele (p. 291).
+- Convingerea = o idee descriptivă despre ceva. Atitudinea, citat exact (p. 291): „ansamblul favorabil sau nefavorabil și persistent în timp al evaluărilor, sentimentelor și predispozițiilor spre acțiune ale unei persoane în legătură cu un obiect sau cu o idee". Atitudinile sunt greu de schimbat, deci firmele se adaptează la ele (p. 291).
+- Exemplu alimentar: campania „Aveți lapte?" din California (1993) nu a încercat să convingă că laptele e sănătos (oamenii știau deja), ci le-a amintit cât de neplăcut e să rămâi fără lapte. Vânzările: −1,67% în anul dinainte, +1,07% după un an (p. 291).
+- Modelul valorii așteptate: consumatorul combină convingerile despre fiecare marcă, ponderate cu importanța fiecărui atribut (exemplul cu laptopurile, tabelul 6.3, p. 292–293). Strategii pentru o marcă rămasă în urmă: repoziționare reală, repoziționare psihologică, depoziționare competitivă, schimbarea ponderilor, atragerea atenției asupra atributelor neglijate, schimbarea idealurilor (p. 293).
+- Modele necompensatoare (euristica alegerii, „scurtături"): euristica de legătură (un prag minim la fiecare atribut), lexicografică (cea mai bună la atributul cel mai important), eliminarea pe aspecte (p. 295–296). Folosirea lor depinde de persoană, de situație (timp, număr de mărci) și de contextul social (p. 296).
+
+#### Decizia de cumpărare (p. 293–297)
+
+- Cinci subdecizii: marca, distribuitorul, cantitatea, momentul, metoda de plată (p. 293). La produsele obișnuite (zahărul) deliberarea e mică (p. 295).
+- Doi factori se pun între intenție și decizie (figura 6.6, p. 296): atitudinile celorlalți (cu cât persoana e mai apropiată și mai categorică, cu atât influența e mai mare; merge și în sens pozitiv) și factorii conjuncturali neprevăzuți (pierderea serviciului, altă cheltuială urgentă, un vânzător nepriceput) (p. 296–297).
+- Infomediarii: Consumer Reports, J. D. Power, criticii, recenziile cititorilor de pe Amazon, camerele de chat unde se discută despre produse (p. 297).
+- Riscul perceput, șase tipuri: funcțional, fizic, financiar, social, psihologic, temporal (p. 297). Depinde de banii în joc, de incertitudine și de încrederea în sine; consumatorii îl reduc evitând decizia, întrebând prietenii, preferând mărci naționale și garanții (p. 297).
+
+#### Comportamentul postcumpărare (p. 298–300)
+
+- După achiziție poate apărea disonanța: consumatorul caută informații care să-i justifice alegerea (p. 298).
+- Satisfacția depinde de distanța dintre așteptări și performanța percepută: dezamăgit, satisfăcut, încântat (p. 298). Așteptările vin de la vânzători, prieteni și alte surse; promisiunile trebuie să fie fidele performanței (p. 298).
+- Clientul mulțumit cumpără din nou (Toyota: 75% foarte mulțumiți, cam 75% ar cumpăra iar) și vorbește bine despre marcă (p. 298–299). Citat exact al marketerilor (p. 299): „Cea mai bună reclamă pe care ne-o putem face este un client satisfăcut".
+- Clientul nemulțumit abandonează sau returnează produsul, face reclamație, nu mai cumpără sau îi avertizează pe prieteni (p. 299). Comunicarea după achiziție reduce returnările (p. 299).
+- Utilizarea și debarasarea (figura 6.7, după Jacoby et al., 1977, p. 299): rata de consum dictează cât de repede revine clientul; înlocuirea poate fi legată de un eveniment sau un moment al anului; contează și impactul asupra mediului (p. 299–300).
+
+#### Alte teorii ale deciziei (p. 300–305)
+
+- Decizia nu e mereu planificată atent (p. 300). Implicarea = cât de mult se angajează consumatorul și cât prelucrează informația la un stimul de marketing (p. 300).
+- Modelul probabilității de analiză elaborată (Petty și Cacioppo, citați de Kotler, nota 74): calea principală (judecată atentă a informațiilor importante) și calea periferică (asocieri cu indicii periferice: girul unei celebrități, o sursă credibilă). Calea principală cere motivație, capacitate și ocazie; dacă lipsește una, consumatorul ia calea periferică (p. 301).
+- Implicare redusă, fără diferențe între mărci: sarea de bucătărie; alegerea repetată e obișnuință, nu fidelitate. La majoritatea produselor ieftine și cumpărate des implicarea e redusă (p. 301).
+- Cum se crește implicarea (doar până la moderat): legătura cu o problemă (Crest și cariile), cu o situație personală (sucuri cu vitamine și calciu), reclame emoționale (cerealele și bolile cardiace), un atribut nou (p. 301–302). Altfel contează indiciile periferice: familiaritatea cu marca, celebritățile, ambalajul, promoțiile (p. 302).
+- Comportamentul orientat spre varietate: implicare redusă, dar diferențe mari între mărci; biscuiții; schimbarea mărcii vine din dorința de a încerca altceva, nu din nemulțumire. Liderul vrea obișnuință (raft, stoc, reclame de reamintire); concurenții vor varietate (prețuri, cupoane, mostre) (p. 302).
+- Euristici: disponibilitatea (ce îți vine ușor în minte pare mai probabil), reprezentativitatea (ambalajele seamănă ca să pară „din categorie"), ancorarea și ajustarea (prima impresie) (p. 302–303).
+- Contabilizarea mentală (Thaler, citat de Kotler): banii sunt împărțiți în „conturi" mentale; exemplul biletului de concert pierdut; patru principii despre câștiguri și pierderi (p. 303–305).
+- Cum află firmele cum decurge procesul: metodele introspectivă, retrospectivă, prospectivă, prescriptivă (p. 305).
+
+#### Rezumatul capitolului (p. 306)
+
+- Confirmă cele cinci etape și faptul că atitudinile celorlalți, factorii neprevăzuți și riscul perceput influențează decizia. (Rezumatul spune tot „trei tipuri de factori" + patru procese psihologice, ca la p. 261.)
+
 #### Note de subsol ale lui Kotler bune de urmărit (originalele, de căutat; notele sunt la p. 306–310)
 
 Nota 24 (Aaker, personalitatea mărcii), nota 36 (Maslow, *Motivation and Personality*; figura 6.2 dă ed. a 2-a, 1970), nota 37 (Herzberg), nota 5 (liderii de opinie), nota 38 (percepția). Regula din ghid: e mai bine să citim originalul decât „citat în Kotler și Keller".

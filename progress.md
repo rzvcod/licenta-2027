@@ -7,8 +7,8 @@
 | Ce | Stare |
 |---|---|
 | Faza | Capitolul I: 1.1 și 1.2 din Kotler & Keller cap. 6 |
-| Am de făcut (cu sursă) | Nimic urgent. Capitolul I (1.1, apoi 1.2), fără termen: Claude scrie ciornele, eu le citesc (mailul coordonatoarei, joi 26 nov). Rescrierea: când hotărăsc eu (regula 4) |
-| Propuneri Claude | Ciorna 1.2 · surse recente pentru 1.1 · întrebările pentru coordonatoare din „Fapte deschise” |
+| Am de făcut (cu sursă) | Nimic urgent. Să citesc ciornele 1.1 și 1.2, fără termen (mailul coordonatoarei, joi 26 nov: capitolul I, 1.1 și 1.2). Rescrierea lor: când hotărăsc eu (regula 4) |
+| Propuneri Claude | Originalele lui Petty și Cacioppo și Thaler (citați prin Kotler în 1.2) · surse recente pentru 1.1 · întrebările pentru coordonatoare din „Fapte deschise” |
 | Gata | Repo-ul (4 dec 2026), cuprinsul de la coordonatoare |
 | Necunoscute | Fapte deschise în `decisions.md` |
 | Actualizat | 2026-12-07 |
@@ -50,3 +50,8 @@
 - **Claude a făcut:** C1 închisă (rămâne ca acum); C2 deschisă (sfaturile din notițele din 28 oct: de la doamna sau ale mele?); la 1.3 scrie acum doar „nescris”; „până unde scriem” trecut la Fapte deschise.
 - **Eu (mai târziu):** tot ce e în notițele din 28 oct, cu TIPS cu tot, e de la doamna; Google Scholar e o unealtă de folosit când e nevoie. „Deci ce mai e de făcut acum?”
 - **Claude a făcut:** C2 închisă; precizarea pusă în notițele din Zoom.
+
+### Luni 7 dec 2026: ciorna 1.2
+
+- **Eu:** „Stai puțin, n-ai scris și 1.1 și 1.2?” (nu: doar 1.1). Apoi: „Scrie direkt și 1.2.”
+- **Claude a făcut:** a citit Kotler cap. 6, p. 286–306; a completat fișa cu ideile și paginile pentru 1.2; a scris ciorna 1 a lui 1.2 (circa 2.100 de cuvinte, vreo 5 pagini), direct, fără plan aprobat întâi. Figura nr. 2 (modelul în cinci etape) e de refăcut în Word.
