@@ -43,3 +43,8 @@
 
 - **Eu:** „chiar trebuie să rescriu acum tot asta? Mi-a zis doamna?” Apoi: regula trebuie îmbunătățită ca să nu primesc sarcini pe care nu le cere doamna sau eu; „Da, aplică ce trebuie.”
 - **Claude a făcut:** regula 12 în `CLAUDE.md` (sarcini doar cu sursă: ce · cum · până când · de unde vine); „Următorul pas” împărțit în „Am de făcut (cu sursă)” și „Propuneri Claude”; scos „de rescris” din cuprins și din antetul ciornei.
+
+### Luni 7 dec 2026: ciornele rămân în repo; 1.3
+
+- **Eu:** am citit 1.1 în mare, e ok. Ciornele rămân în repo, le citesc din linkul din chat (Word-ul se deschide greu pe MacBook). La 1.3 scria „Surse din Google Scholar”, dar doamna n-a zis nimic: Google Scholar e doar un tool la îndemână, așteptăm ce zice ea. „Până unde mergem?”
+- **Claude a făcut:** C1 închisă (rămâne ca acum); C2 deschisă (sfaturile din notițele din 28 oct: de la doamna sau ale mele?); la 1.3 scrie acum doar „nescris”; „până unde scriem” trecut la Fapte deschise.

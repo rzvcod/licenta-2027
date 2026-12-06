@@ -30,7 +30,8 @@ Fiecare contradicție primește următorul număr. Rămâne deschisă până ră
 
 | C | Data | Ce scria înainte | Ce e nou | Întrebare · stare |
 |---|---|---|---|---|
-| C1 | 2026-12-07 | Decis (4 dec): „Ciornele stau **în repo**, un fișier pe capitol; Word-ul se face la final” | Tu (7 dec): ciornele în **Google Docs**; când cere doamna, Claude face Word-ul după reguli | **Întrebare:** ciornele se mută în Google Docs? Variante: (a) Google Docs e locul în care citești și rescrii, iar Claude ține copia în repo (istoricul „cine a scris ce”, regula 4); (b) totul doar în Google Docs; (c) rămâne ca acum. · **deschisă** |
+| C1 | 2026-12-07 | Decis (4 dec): „Ciornele stau **în repo**, un fișier pe capitol; Word-ul se face la final” | Tu (7 dec): ciornele în Google Docs | **Închisă 7 dec (eu): rămâne ca acum.** Citesc ciornele din linkul pe care mi-l dă Claude în chat („E ok să rămânem așa”); Word-ul doar la final. (Google Docs-ul conectat la Claude e al Bucharest Kicks, nu al meu.) |
+| C2 | 2026-12-07 | `coordonator/2026-10-28-zoom.md` pune Google Scholar la „Sfaturi” de la coordonatoare (în notițele mele din PDF: „TIPS: googel academics – social media impact on purchasing behavoir…”) | Tu (7 dec): „Doamna n-a zis nimic, e doar o sugestie de-a mea” | **Întrebare:** sfaturile de la „TIPS” din notițele din 28 oct le-a dat doamna în Zoom sau sunt ideile tale? · **deschisă** |
 
 ## Fapte deschise
 
@@ -41,6 +42,7 @@ Singurul loc pentru lucrurile necunoscute. Când un fapt se confirmă, se scrie 
 | ✅ Data mailului cu cuprinsul | Datarea corectă în `coordonator/` | **Închis 4 dec (eu):** primit pe mailul ASE pe 26 nov 2026 |
 | Editura, orașul și anul ediției românești Kotler & Keller (indiciu din PDF, 4 dec: subsolul paginilor scrie „ED 5”, culegere 27.10.2005) | Rândul din bibliografie și fiecare citare din text („Kotler și Keller, [an]”) | catalogul unei biblioteci / coordonatoarea |
 | Facultatea noastră (EAM) are un ghid propriu care diferă de ghidul ASE de bune practici (Harvard, Times New Roman 12, ~40 p.)? | Cum arată fiecare citare și pagina | coordonatoarea / secretariat |
+| Ce vrea coordonatoarea după 1.1 și 1.2: tot capitolul I (cu 1.3) înainte să-i trimit ceva, sau 1.1–1.2 întâi? Mailul din 26 nov zice doar „să începi să scrii la capitolul I” și că, din Kotler cap. 6, „acestea ar fi pentru 1.1 și 1.2” | Până unde scriem înainte să-i trimit | coordonatoarea |
 | Termenul de predare a licenței și termenele pe capitole | Planificarea în `infinite-time` | coordonatoarea / secretariat |
 | Lungimea: ghidul zice cam 40 de pagini; coordonatoarea are altă cifră? | Cât scriem la fiecare subcapitol | coordonatoarea |
 | Titlul final: „alimente" (tema) sau „produse agroalimentare" (cap. III) | Pagina de titlu, consecvența | coordonatoarea |

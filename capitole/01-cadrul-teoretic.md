@@ -53,4 +53,4 @@ Percepția este procesul prin care o persoană selectează, organizează și int
 
 ## 1.3. Social media – factor de influență a deciziei de cumpărare
 
-*Mai târziu. Surse din Google Scholar.*
+*Nescris. Coordonatoarea nu a spus încă nimic despre 1.3.*

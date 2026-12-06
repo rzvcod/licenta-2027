@@ -9,7 +9,7 @@ Schimbările de cuprins sunt MARI: doar cu OK-ul meu și, unde e cazul, al coord
 | **Cap. I** | **Cadrul teoretico-metodologic al comportamentului de cumpărare** | | `capitole/01-cadrul-teoretic.md` |
 | 1.1 | Comportamentul de cumpărare – concept și factori de influență | ✍️ **ciornă 1 (Claude, 4 dec)** (sursa: Kotler & Keller, cap. 6) | `capitole/01-cadrul-teoretic.md` |
 | 1.2 | Procesul deciziei de cumpărare | ▶ **acum** (sursa: Kotler & Keller, cap. 6) | |
-| 1.3 | Social media – factor de influență a deciziei de cumpărare | după 1.1–1.2 | |
+| 1.3 | Social media – factor de influență a deciziei de cumpărare | nescris (coordonatoarea nu a spus încă nimic despre el) | |
 | **Cap. II** | **Analiza influenței social media asupra comportamentului de cumpărare** | | `capitole/02-analiza-social-media.md` |
 | 2.1 | Revizuirea literaturii de specialitate privind influența social media asupra comportamentului de cumpărare | mai târziu | |
 | 2.2 | Analiza … | **de stabilit împreună cu coordonatoarea** (vezi Propuneri) | |
