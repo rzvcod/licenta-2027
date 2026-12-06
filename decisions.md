@@ -30,7 +30,7 @@ Fiecare contradicție primește următorul număr. Rămâne deschisă până ră
 
 | C | Data | Ce scria înainte | Ce e nou | Întrebare · stare |
 |---|---|---|---|---|
-| — | | | | *niciuna încă* |
+| C1 | 2026-12-07 | Decis (4 dec): „Ciornele stau **în repo**, un fișier pe capitol; Word-ul se face la final” | Tu (7 dec): ciornele în **Google Docs**; când cere doamna, Claude face Word-ul după reguli | **Întrebare:** ciornele se mută în Google Docs? Variante: (a) Google Docs e locul în care citești și rescrii, iar Claude ține copia în repo (istoricul „cine a scris ce”, regula 4); (b) totul doar în Google Docs; (c) rămâne ca acum. · **deschisă** |
 
 ## Fapte deschise
 
