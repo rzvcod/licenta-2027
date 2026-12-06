@@ -31,7 +31,7 @@ Fiecare contradicție primește următorul număr. Rămâne deschisă până ră
 | C | Data | Ce scria înainte | Ce e nou | Întrebare · stare |
 |---|---|---|---|---|
 | C1 | 2026-12-07 | Decis (4 dec): „Ciornele stau **în repo**, un fișier pe capitol; Word-ul se face la final” | Tu (7 dec): ciornele în Google Docs | **Închisă 7 dec (eu): rămâne ca acum.** Citesc ciornele din linkul pe care mi-l dă Claude în chat („E ok să rămânem așa”); Word-ul doar la final. (Google Docs-ul conectat la Claude e al Bucharest Kicks, nu al meu.) |
-| C2 | 2026-12-07 | `coordonator/2026-10-28-zoom.md` pune Google Scholar la „Sfaturi” de la coordonatoare (în notițele mele din PDF: „TIPS: googel academics – social media impact on purchasing behavoir…”) | Tu (7 dec): „Doamna n-a zis nimic, e doar o sugestie de-a mea” | **Întrebare:** sfaturile de la „TIPS” din notițele din 28 oct le-a dat doamna în Zoom sau sunt ideile tale? · **deschisă** |
+| C2 | 2026-12-07 | `coordonator/2026-10-28-zoom.md` pune Google Scholar la „Sfaturi” de la coordonatoare (în notițele mele din PDF: „TIPS: googel academics – social media impact on purchasing behavoir…”) | Tu (7 dec): „Doamna n-a zis nimic, e doar o sugestie de-a mea” | **Închisă 7 dec (eu): tot ce e în notițele din 28 oct, cu TIPS cu tot, e de la doamna.** Google Scholar e o unealtă pe care o folosim când avem nevoie, nu un plan pentru 1.3 (în mail nu l-a legat de niciun subcapitol). `coordonator/2026-10-28-zoom.md` rămâne cum e |
 
 ## Fapte deschise
 
